@@ -1,0 +1,335 @@
+# Copyright (C) 2026 George Vasiliades
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Image Metadata 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Poseidonas/image-metadata/issues\n"
+"Last-Translator: George Vasiliades\n"
+"Language-Team: George Vasiliades\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-08-18T14:35:58+00:00\n"
+"PO-Revision-Date: 2026-08-18 20:00+0300\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: image-metadata\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: image-metadata.php
+#: includes/class-settings.php:20
+#: includes/class-settings.php:21
+msgid "Image Metadata"
+msgstr "Image Metadata"
+
+#. Plugin URI of the plugin
+#: image-metadata.php
+msgid "https://github.com/Poseidonas/image-metadata"
+msgstr "https://github.com/Poseidonas/image-metadata"
+
+#. Description of the plugin
+#: image-metadata.php
+msgid "Writes the alt text, caption and title of images in the media library using the AI provider already configured in WordPress. Existing values are never overwritten."
+msgstr "Γράφει το alt text, τη λεζάντα και τον τίτλο των εικόνων της βιβλιοθήκης πολυμέσων μέσω του παρόχου AI που έχει ήδη ρυθμιστεί στο WordPress. Οι υπάρχουσες τιμές δεν αντικαθίστανται ποτέ."
+
+#. Author of the plugin
+#: image-metadata.php
+msgid "George Vasiliades"
+msgstr "George Vasiliades"
+
+#. Author URI of the plugin
+#: image-metadata.php
+msgid "https://github.com/Poseidonas"
+msgstr "https://github.com/Poseidonas"
+
+#: includes/class-generator.php:87
+msgid "That item is not a media file."
+msgstr "Αυτό το στοιχείο δεν είναι αρχείο πολυμέσων."
+
+#: includes/class-generator.php:93
+msgid "Only JPEG, PNG, WebP, GIF and AVIF images are described."
+msgstr "Περιγράφονται μόνο εικόνες JPEG, PNG, WebP, GIF και AVIF."
+
+#: includes/class-generator.php:100
+msgid "The image is smaller than the minimum size."
+msgstr "Η εικόνα είναι μικρότερη από το ελάχιστο μέγεθος."
+
+#: includes/class-generator.php:113
+msgid "No AI provider is configured in Settings, Connectors."
+msgstr "Δεν έχει ρυθμιστεί πάροχος AI στις Ρυθμίσεις, Connectors."
+
+#: includes/class-generator.php:133
+msgid "The image file could not be found on disk."
+msgstr "Το αρχείο της εικόνας δεν βρέθηκε στον δίσκο."
+
+#: includes/class-generator.php:154
+msgid "The provider did not return usable data."
+msgstr "Ο πάροχος δεν επέστρεψε αξιοποιήσιμα δεδομένα."
+
+#. translators: %d: maximum number of characters.
+#: includes/class-generator.php:166
+#, php-format
+msgid "alt: alternative text of at most %d characters"
+msgstr "alt: εναλλακτικό κείμενο έως %d χαρακτήρες"
+
+#: includes/class-generator.php:171
+msgid "caption: one short sentence that can be shown under the image"
+msgstr "caption: μία σύντομη πρόταση που μπορεί να εμφανιστεί κάτω από την εικόνα"
+
+#: includes/class-generator.php:174
+msgid "title: a few words naming the subject, without punctuation at the end"
+msgstr "title: λίγες λέξεις που ονομάζουν το θέμα, χωρίς σημείο στίξης στο τέλος"
+
+#. translators: 1: list of requested fields, 2: language name.
+#: includes/class-generator.php:179
+#, php-format
+msgid "Return %1$s. Write in %2$s."
+msgstr "Επίστρεψε %1$s. Γράψε στα %2$s."
+
+#: includes/class-media.php:56
+msgid "Write metadata"
+msgstr "Συγγραφή μεταδεδομένων"
+
+#: includes/class-media.php:65
+#: includes/class-settings.php:80
+msgid "You are not allowed to do this."
+msgstr "Δεν έχετε δικαίωμα για αυτή την ενέργεια."
+
+#: includes/class-media.php:97
+msgid "The metadata of the image was written."
+msgstr "Τα μεταδεδομένα της εικόνας γράφτηκαν."
+
+#: includes/class-media.php:100
+msgid "Nothing was written, because the image already has every field that is switched on."
+msgstr "Δεν γράφτηκε τίποτα, επειδή η εικόνα έχει ήδη κάθε πεδίο που είναι ενεργό."
+
+#: includes/class-media.php:106
+msgid "The metadata could not be written."
+msgstr "Τα μεταδεδομένα δεν ήταν δυνατό να γραφτούν."
+
+#: includes/class-media.php:114
+msgid "Metadata"
+msgstr "Μεταδεδομένα"
+
+#: includes/class-media.php:133
+msgid "Complete"
+msgstr "Πλήρες"
+
+#: includes/class-media.php:138
+msgid "alt text"
+msgstr "alt text"
+
+#: includes/class-media.php:139
+msgid "caption"
+msgstr "λεζάντα"
+
+#: includes/class-media.php:140
+msgid "title"
+msgstr "τίτλος"
+
+#. translators: %s: comma separated list of field names.
+#: includes/class-media.php:151
+#, php-format
+msgid "Missing: %s"
+msgstr "Λείπουν: %s"
+
+#: includes/class-plugin.php:97
+msgid "Describe the image for someone who cannot see it. State what is shown, plainly and without interpretation. Do not begin with wording such as an image of or a picture of, and do not mention that this is an image."
+msgstr "Περίγραψε την εικόνα για κάποιον που δεν μπορεί να τη δει. Δήλωσε τι απεικονίζεται, απλά και χωρίς ερμηνεία. Μην ξεκινάς με διατυπώσεις όπως μια εικόνα με ή μια φωτογραφία με, και μην αναφέρεις ότι πρόκειται για εικόνα."
+
+#: includes/class-settings.php:30
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+#: includes/class-settings.php:144
+msgid "Whichever WordPress selects"
+msgstr "Όποιον επιλέξει το WordPress"
+
+#. translators: %s: provider name.
+#: includes/class-settings.php:156
+#, php-format
+msgid "%s (no key configured)"
+msgstr "%s (δεν έχει ρυθμιστεί κλειδί)"
+
+#: includes/class-settings.php:196
+msgid "An AI provider is available."
+msgstr "Υπάρχει διαθέσιμος πάροχος AI."
+
+#. translators: %s: comma separated provider names.
+#: includes/class-settings.php:199
+#, php-format
+msgid "Ready. Configured providers: %s."
+msgstr "Έτοιμο. Ρυθμισμένοι πάροχοι: %s."
+
+#: includes/class-settings.php:202
+msgid "Every image costs one request on your own provider account."
+msgstr "Κάθε εικόνα κοστίζει ένα αίτημα στον δικό σας λογαριασμό παρόχου."
+
+#. translators: %s: link to the Connectors screen.
+#: includes/class-settings.php:207
+#, php-format
+msgid "No AI provider is configured, so nothing can be written yet. Add a key under %s."
+msgstr "Δεν έχει ρυθμιστεί πάροχος AI, οπότε δεν μπορεί να γραφτεί τίποτα ακόμα. Προσθέστε κλειδί στο %s."
+
+#: includes/class-settings.php:208
+msgid "Settings, Connectors"
+msgstr "Ρυθμίσεις, Connectors"
+
+#: includes/class-settings.php:228
+msgid "The existing library"
+msgstr "Η υπάρχουσα βιβλιοθήκη"
+
+#. translators: 1: number of images, 2: number written today, 3: daily limit.
+#: includes/class-settings.php:233
+#, php-format
+msgid "Images not looked at yet: %1$d. Written today: %2$d of %3$d."
+msgstr "Εικόνες που δεν έχουν εξεταστεί ακόμα: %1$d. Γράφτηκαν σήμερα: %2$d από %3$d."
+
+#. translators: %d: batch size.
+#: includes/class-settings.php:244
+#, php-format
+msgid "Running. %d images are handled each minute until the library is done or the daily limit is reached, after which it waits for the next day."
+msgstr "Σε εξέλιξη. %d εικόνες ανά λεπτό μέχρι να ολοκληρωθεί η βιβλιοθήκη ή να συμπληρωθεί το ημερήσιο όριο, οπότε και περιμένει την επόμενη ημέρα."
+
+#: includes/class-settings.php:255
+msgid "Stop"
+msgstr "Διακοπή"
+
+#: includes/class-settings.php:257
+msgid "Start writing metadata"
+msgstr "Έναρξη συγγραφής μεταδεδομένων"
+
+#: includes/class-settings.php:260
+msgid "Look at every image again"
+msgstr "Επανεξέταση όλων των εικόνων"
+
+#: includes/class-settings.php:263
+msgid "Looking at every image again clears the record of which images were already handled. Metadata that was written stays where it is, and images that already have every field are skipped again."
+msgstr "Η επανεξέταση καθαρίζει την καταγραφή του ποιες εικόνες έχουν ήδη εξεταστεί. Τα μεταδεδομένα που γράφτηκαν παραμένουν, και οι εικόνες που έχουν ήδη κάθε πεδίο παραλείπονται ξανά."
+
+#: includes/class-settings.php:268
+#, php-format
+msgid "Version %s"
+msgstr "Έκδοση %s"
+
+#: includes/class-settings.php:271
+#, php-format
+msgid "Registered site: %s"
+msgstr "Καταχωρημένο site: %s"
+
+#: includes/class-settings.php:272
+msgid "This plugin reports its installation URL to the author for support and update purposes."
+msgstr "Αυτό το πρόσθετο αναφέρει το URL της εγκατάστασής του στον δημιουργό για λόγους υποστήριξης και ενημερώσεων."
+
+#: includes/class-settings.php:274
+#, php-format
+msgid "Installed on: %s"
+msgstr "Εγκατεστημένο στο: %s"
+
+#: includes/class-settings.php:277
+msgid "Documentation"
+msgstr "Τεκμηρίωση"
+
+#: includes/class-settings.php:284
+msgid "What is written"
+msgstr "Τι γράφεται"
+
+#: includes/class-settings.php:285
+msgid "When it runs"
+msgstr "Πότε εκτελείται"
+
+#: includes/class-settings.php:286
+msgid "Limits"
+msgstr "Όρια"
+
+#: includes/class-settings.php:295
+msgid "Alt text"
+msgstr "Alt text"
+
+#: includes/class-settings.php:296
+msgid "Written only when the image has no alt text at all."
+msgstr "Γράφεται μόνο όταν η εικόνα δεν έχει καθόλου alt text."
+
+#: includes/class-settings.php:301
+msgid "Caption"
+msgstr "Λεζάντα"
+
+#: includes/class-settings.php:302
+msgid "Written only when the caption is empty. Captions are shown to visitors under the image."
+msgstr "Γράφεται μόνο όταν η λεζάντα είναι κενή. Οι λεζάντες εμφανίζονται στους επισκέπτες κάτω από την εικόνα."
+
+#: includes/class-settings.php:307
+msgid "Title"
+msgstr "Τίτλος"
+
+#: includes/class-settings.php:308
+msgid "Written only while the title is still the one WordPress made from the file name. A title someone typed is never replaced."
+msgstr "Γράφεται μόνο όσο ο τίτλος είναι ακόμα αυτός που έφτιαξε το WordPress από το όνομα αρχείου. Τίτλος που έγραψε άνθρωπος δεν αντικαθίσταται ποτέ."
+
+#: includes/class-settings.php:313
+msgid "Longest alt text"
+msgstr "Μέγιστο μήκος alt text"
+
+#: includes/class-settings.php:314
+msgid "Characters. 125 is the length screen readers handle comfortably. Between 40 and 300."
+msgstr "Χαρακτήρες. Το 125 είναι το μήκος που χειρίζονται άνετα οι αναγνώστες οθόνης. Από 40 έως 300."
+
+#: includes/class-settings.php:321
+msgid "Instruction to the model"
+msgstr "Οδηγία προς το μοντέλο"
+
+#: includes/class-settings.php:322
+msgid "Leave empty to use the built in instruction. The language of the site is added automatically."
+msgstr "Αφήστε το κενό για να χρησιμοποιηθεί η ενσωματωμένη οδηγία. Η γλώσσα του site προστίθεται αυτόματα."
+
+#: includes/class-settings.php:327
+msgid "Write metadata for new uploads"
+msgstr "Συγγραφή μεταδεδομένων για νέα αρχεία"
+
+#: includes/class-settings.php:328
+msgid "Thirty seconds after an image is added, so the upload itself is never held up. Off by default because each image costs a request."
+msgstr "Τριάντα δευτερόλεπτα μετά την προσθήκη της εικόνας, ώστε το ίδιο το ανέβασμα να μην καθυστερεί ποτέ. Ανενεργό από προεπιλογή επειδή κάθε εικόνα κοστίζει ένα αίτημα."
+
+#: includes/class-settings.php:333
+msgid "Provider"
+msgstr "Πάροχος"
+
+#: includes/class-settings.php:334
+msgid "Keys are managed by WordPress under Settings, Connectors. This plugin never asks for a key of its own."
+msgstr "Τα κλειδιά διαχειρίζεται το WordPress στις Ρυθμίσεις, Connectors. Αυτό το πρόσθετο δεν ζητά ποτέ δικό του κλειδί."
+
+#: includes/class-settings.php:339
+msgid "Show a Metadata column in the media list"
+msgstr "Εμφάνιση στήλης Μεταδεδομένα στη λίστα πολυμέσων"
+
+#: includes/class-settings.php:340
+msgid "States which of the switched on fields each image is still missing."
+msgstr "Δηλώνει ποια από τα ενεργά πεδία λείπουν ακόμα από κάθε εικόνα."
+
+#: includes/class-settings.php:345
+msgid "Images per day"
+msgstr "Εικόνες ανά ημέρα"
+
+#: includes/class-settings.php:346
+msgid "Counted from midnight UTC across every route, including single images and new uploads. Between 1 and 5000."
+msgstr "Μετρούνται από τα μεσάνυχτα UTC για κάθε διαδρομή, μαζί με μεμονωμένες εικόνες και νέα αρχεία. Από 1 έως 5000."
+
+#: includes/class-settings.php:353
+msgid "Images per run"
+msgstr "Εικόνες ανά εκτέλεση"
+
+#: includes/class-settings.php:354
+msgid "How many images the scheduled task handles each time it runs, roughly once a minute while it is running. Between 1 and 25."
+msgstr "Πόσες εικόνες χειρίζεται η προγραμματισμένη εργασία κάθε φορά που τρέχει, περίπου μία φορά το λεπτό όσο βρίσκεται σε εξέλιξη. Από 1 έως 25."
+
+#: includes/class-settings.php:361
+msgid "Smallest image"
+msgstr "Ελάχιστο μέγεθος εικόνας"
+
+#: includes/class-settings.php:362
+msgid "Pixels. Images narrower or shorter than this are skipped, which keeps icons and spacers out. Zero switches the check off."
+msgstr "Εικονοστοιχεία. Εικόνες στενότερες ή χαμηλότερες από αυτό παραλείπονται, ώστε να μένουν εκτός τα εικονίδια και τα κενά. Το μηδέν απενεργοποιεί τον έλεγχο."
+
+#: includes/class-updater.php:78
+msgid "The update package could not be renamed."
+msgstr "Το πακέτο ενημέρωσης δεν ήταν δυνατό να μετονομαστεί."

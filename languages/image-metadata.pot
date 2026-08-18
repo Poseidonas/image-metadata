@@ -1,0 +1,334 @@
+# Copyright (C) 2026 George Vasiliades
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Image Metadata 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Poseidonas/image-metadata/issues\n"
+"Last-Translator: George Vasiliades\n"
+"Language-Team: George Vasiliades\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-08-18T14:35:58+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: image-metadata\n"
+
+#. Plugin Name of the plugin
+#: image-metadata.php
+#: includes/class-settings.php:20
+#: includes/class-settings.php:21
+msgid "Image Metadata"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: image-metadata.php
+msgid "https://github.com/Poseidonas/image-metadata"
+msgstr ""
+
+#. Description of the plugin
+#: image-metadata.php
+msgid "Writes the alt text, caption and title of images in the media library using the AI provider already configured in WordPress. Existing values are never overwritten."
+msgstr ""
+
+#. Author of the plugin
+#: image-metadata.php
+msgid "George Vasiliades"
+msgstr ""
+
+#. Author URI of the plugin
+#: image-metadata.php
+msgid "https://github.com/Poseidonas"
+msgstr ""
+
+#: includes/class-generator.php:87
+msgid "That item is not a media file."
+msgstr ""
+
+#: includes/class-generator.php:93
+msgid "Only JPEG, PNG, WebP, GIF and AVIF images are described."
+msgstr ""
+
+#: includes/class-generator.php:100
+msgid "The image is smaller than the minimum size."
+msgstr ""
+
+#: includes/class-generator.php:113
+msgid "No AI provider is configured in Settings, Connectors."
+msgstr ""
+
+#: includes/class-generator.php:133
+msgid "The image file could not be found on disk."
+msgstr ""
+
+#: includes/class-generator.php:154
+msgid "The provider did not return usable data."
+msgstr ""
+
+#. translators: %d: maximum number of characters.
+#: includes/class-generator.php:166
+#, php-format
+msgid "alt: alternative text of at most %d characters"
+msgstr ""
+
+#: includes/class-generator.php:171
+msgid "caption: one short sentence that can be shown under the image"
+msgstr ""
+
+#: includes/class-generator.php:174
+msgid "title: a few words naming the subject, without punctuation at the end"
+msgstr ""
+
+#. translators: 1: list of requested fields, 2: language name.
+#: includes/class-generator.php:179
+#, php-format
+msgid "Return %1$s. Write in %2$s."
+msgstr ""
+
+#: includes/class-media.php:56
+msgid "Write metadata"
+msgstr ""
+
+#: includes/class-media.php:65
+#: includes/class-settings.php:80
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-media.php:97
+msgid "The metadata of the image was written."
+msgstr ""
+
+#: includes/class-media.php:100
+msgid "Nothing was written, because the image already has every field that is switched on."
+msgstr ""
+
+#: includes/class-media.php:106
+msgid "The metadata could not be written."
+msgstr ""
+
+#: includes/class-media.php:114
+msgid "Metadata"
+msgstr ""
+
+#: includes/class-media.php:133
+msgid "Complete"
+msgstr ""
+
+#: includes/class-media.php:138
+msgid "alt text"
+msgstr ""
+
+#: includes/class-media.php:139
+msgid "caption"
+msgstr ""
+
+#: includes/class-media.php:140
+msgid "title"
+msgstr ""
+
+#. translators: %s: comma separated list of field names.
+#: includes/class-media.php:151
+#, php-format
+msgid "Missing: %s"
+msgstr ""
+
+#: includes/class-plugin.php:97
+msgid "Describe the image for someone who cannot see it. State what is shown, plainly and without interpretation. Do not begin with wording such as an image of or a picture of, and do not mention that this is an image."
+msgstr ""
+
+#: includes/class-settings.php:30
+msgid "Settings"
+msgstr ""
+
+#: includes/class-settings.php:144
+msgid "Whichever WordPress selects"
+msgstr ""
+
+#. translators: %s: provider name.
+#: includes/class-settings.php:156
+#, php-format
+msgid "%s (no key configured)"
+msgstr ""
+
+#: includes/class-settings.php:196
+msgid "An AI provider is available."
+msgstr ""
+
+#. translators: %s: comma separated provider names.
+#: includes/class-settings.php:199
+#, php-format
+msgid "Ready. Configured providers: %s."
+msgstr ""
+
+#: includes/class-settings.php:202
+msgid "Every image costs one request on your own provider account."
+msgstr ""
+
+#. translators: %s: link to the Connectors screen.
+#: includes/class-settings.php:207
+#, php-format
+msgid "No AI provider is configured, so nothing can be written yet. Add a key under %s."
+msgstr ""
+
+#: includes/class-settings.php:208
+msgid "Settings, Connectors"
+msgstr ""
+
+#: includes/class-settings.php:228
+msgid "The existing library"
+msgstr ""
+
+#. translators: 1: number of images, 2: number written today, 3: daily limit.
+#: includes/class-settings.php:233
+#, php-format
+msgid "Images not looked at yet: %1$d. Written today: %2$d of %3$d."
+msgstr ""
+
+#. translators: %d: batch size.
+#: includes/class-settings.php:244
+#, php-format
+msgid "Running. %d images are handled each minute until the library is done or the daily limit is reached, after which it waits for the next day."
+msgstr ""
+
+#: includes/class-settings.php:255
+msgid "Stop"
+msgstr ""
+
+#: includes/class-settings.php:257
+msgid "Start writing metadata"
+msgstr ""
+
+#: includes/class-settings.php:260
+msgid "Look at every image again"
+msgstr ""
+
+#: includes/class-settings.php:263
+msgid "Looking at every image again clears the record of which images were already handled. Metadata that was written stays where it is, and images that already have every field are skipped again."
+msgstr ""
+
+#: includes/class-settings.php:268
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+#: includes/class-settings.php:271
+#, php-format
+msgid "Registered site: %s"
+msgstr ""
+
+#: includes/class-settings.php:272
+msgid "This plugin reports its installation URL to the author for support and update purposes."
+msgstr ""
+
+#: includes/class-settings.php:274
+#, php-format
+msgid "Installed on: %s"
+msgstr ""
+
+#: includes/class-settings.php:277
+msgid "Documentation"
+msgstr ""
+
+#: includes/class-settings.php:284
+msgid "What is written"
+msgstr ""
+
+#: includes/class-settings.php:285
+msgid "When it runs"
+msgstr ""
+
+#: includes/class-settings.php:286
+msgid "Limits"
+msgstr ""
+
+#: includes/class-settings.php:295
+msgid "Alt text"
+msgstr ""
+
+#: includes/class-settings.php:296
+msgid "Written only when the image has no alt text at all."
+msgstr ""
+
+#: includes/class-settings.php:301
+msgid "Caption"
+msgstr ""
+
+#: includes/class-settings.php:302
+msgid "Written only when the caption is empty. Captions are shown to visitors under the image."
+msgstr ""
+
+#: includes/class-settings.php:307
+msgid "Title"
+msgstr ""
+
+#: includes/class-settings.php:308
+msgid "Written only while the title is still the one WordPress made from the file name. A title someone typed is never replaced."
+msgstr ""
+
+#: includes/class-settings.php:313
+msgid "Longest alt text"
+msgstr ""
+
+#: includes/class-settings.php:314
+msgid "Characters. 125 is the length screen readers handle comfortably. Between 40 and 300."
+msgstr ""
+
+#: includes/class-settings.php:321
+msgid "Instruction to the model"
+msgstr ""
+
+#: includes/class-settings.php:322
+msgid "Leave empty to use the built in instruction. The language of the site is added automatically."
+msgstr ""
+
+#: includes/class-settings.php:327
+msgid "Write metadata for new uploads"
+msgstr ""
+
+#: includes/class-settings.php:328
+msgid "Thirty seconds after an image is added, so the upload itself is never held up. Off by default because each image costs a request."
+msgstr ""
+
+#: includes/class-settings.php:333
+msgid "Provider"
+msgstr ""
+
+#: includes/class-settings.php:334
+msgid "Keys are managed by WordPress under Settings, Connectors. This plugin never asks for a key of its own."
+msgstr ""
+
+#: includes/class-settings.php:339
+msgid "Show a Metadata column in the media list"
+msgstr ""
+
+#: includes/class-settings.php:340
+msgid "States which of the switched on fields each image is still missing."
+msgstr ""
+
+#: includes/class-settings.php:345
+msgid "Images per day"
+msgstr ""
+
+#: includes/class-settings.php:346
+msgid "Counted from midnight UTC across every route, including single images and new uploads. Between 1 and 5000."
+msgstr ""
+
+#: includes/class-settings.php:353
+msgid "Images per run"
+msgstr ""
+
+#: includes/class-settings.php:354
+msgid "How many images the scheduled task handles each time it runs, roughly once a minute while it is running. Between 1 and 25."
+msgstr ""
+
+#: includes/class-settings.php:361
+msgid "Smallest image"
+msgstr ""
+
+#: includes/class-settings.php:362
+msgid "Pixels. Images narrower or shorter than this are skipped, which keeps icons and spacers out. Zero switches the check off."
+msgstr ""
+
+#: includes/class-updater.php:78
+msgid "The update package could not be renamed."
+msgstr ""
